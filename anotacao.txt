@@ -1,0 +1,8 @@
+penssar na lógica das tabelas e escrever em algum lugar as relações e oq tem dentro
+
+imaginar como vai funcionar da perspetiva do cliente o front e desenhar no paint e ai sim pensar mais nas tabelas
+
+Fazer tabelas
+DEr 
+Codar
+rotas http
